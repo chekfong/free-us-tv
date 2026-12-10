@@ -309,20 +309,20 @@ def main():
     for line, rest in parse_m3u(open("asia.m3u", encoding="utf-8").read()):
         keep.append((line, rest))
     have = {norm(name(k[0])) for k in keep}
-    for source, playlist in (("pluto", "plutotv_gb"), ("plex", "plex_gb")):
+    for source, playlist, prefix in (("pluto", "plutotv_gb", "UK "), ("plex", "plex_gb", "UK "), ("pluto", "plutotv_ca", "Canada "), ("plex", "plex_ca", "Canada ")):
         for line, rest in parse_m3u(fetch(M3U.format(playlist)).decode("utf-8", "ignore")):
             n = name(line)
             if norm(n) not in have and not is_spanish(n, attr(line, "group-title")):
                 have.add(norm(n))
                 g = guess_group(n) if source == "plex" else attr(line, "group-title")
-                keep.append((set_attr(line, "group-title", "UK " + g), rest))
+                keep.append((set_attr(line, "group-title", prefix + g), rest))
     keep = [k for k in keep if name(k[0]) not in open("dead.txt", encoding="utf-8").read().splitlines()]
 
     # Load every guide
     progs = collections.defaultdict(list)  # channel id -> its listings
     chan_el = {}                           # channel id -> its <channel> entry
     by_name = {}                           # channel name -> an id that has listings
-    for _, _, guide in SOURCES + [("", "", "PlutoTV/gb")]:
+    for _, _, guide in SOURCES + [("", "", "PlutoTV/gb"), ("", "", "PlutoTV/ca")]:
         root = ET.parse(io.BytesIO(gzip.decompress(fetch(EPG.format(guide))))).getroot()
         for p in root.iter("programme"):
             progs[p.get("channel")].append(p)
