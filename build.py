@@ -23,7 +23,6 @@ EPG = "https://github.com/matthuisman/i.mjh.nz/raw/master/{}.xml.gz"
 # Earlier sources win when the same channel appears twice.
 SOURCES = [  # (name, playlist file, guide file)
     ("pluto", "plutotv_us", "PlutoTV/us"),
-    ("samsung", "samsungtvplus_us", "SamsungTVPlus/us"),
     ("plex", "plex_us", "Plex/all"),  # "all" has guides for more Plex channels
     ("roku", "roku_all", "Roku/all"),
 ]
