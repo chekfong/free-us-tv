@@ -2055,3 +2055,51 @@ https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
 #EXTINF:-1 tvg-chno="9712" tvg-id="asia.aljazeeraenglish" group-title="Asia",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-chno="10100" tvg-id="chinese.guangzhoutv" group-title="Chinese",Guangzhou TV
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 tvg-chno="10101" tvg-id="chinese.zhejianginternational" group-title="Chinese",Zhejiang International
+https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-chno="10102" tvg-id="chinese.lanzhounews" group-title="Chinese",Lanzhou News
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-chno="10103" tvg-id="chinese.taiwanindigenoustv" group-title="Chinese",Taiwan Indigenous TV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-chno="10104" tvg-id="chinese.harbinnews" group-title="Chinese",Harbin News
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+#EXTINF:-1 tvg-chno="10105" tvg-id="chinese.yichanggeneral" group-title="Chinese",Yichang General
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-chno="10106" tvg-id="chinese.xizangtvchinese" group-title="Chinese",Xizang TV Chinese
+https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+#EXTINF:-1 tvg-chno="10500" tvg-id="korean.ebs1" group-title="Korean",EBS 1
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10501" tvg-id="korean.ebs2" group-title="Korean",EBS 2
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10502" tvg-id="korean.ebskids" group-title="Korean",EBS Kids
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10503" tvg-id="korean.ebsenglish" group-title="Korean",EBS English
+https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10504" tvg-id="korean.ktv" group-title="Korean",KTV
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="10505" tvg-id="korean.gugaktv" group-title="Korean",Gugak TV
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="10506" tvg-id="korean.tbsseoul" group-title="Korean",TBS Seoul
+https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="10507" tvg-id="korean.kbcgwangju" group-title="Korean",KBC Gwangju
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="10508" tvg-id="korean.ubculsan" group-title="Korean",UBC Ulsan
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-chno="10509" tvg-id="korean.jejumbc" group-title="Korean",Jeju MBC
+https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
+#EXTINF:-1 tvg-chno="10510" tvg-id="korean.abn" group-title="Korean",ABN
+https://vod2.abn.co.kr/IPHONE/abn.m3u8
+#EXTINF:-1 tvg-chno="10511" tvg-id="korean.btn" group-title="Korean",BTN
+https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10512" tvg-id="korean.oun" group-title="Korean",OUN
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+#EXTINF:-1 tvg-chno="10900" tvg-id="japanese.weathernews" group-title="Japanese",Weathernews
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-chno="10901" tvg-id="japanese.shopchannel" group-title="Japanese",Shop Channel
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 tvg-chno="10902" tvg-id="japanese.qvcjapan" group-title="Japanese",QVC Japan
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-chno="10903" tvg-id="japanese.cgntvjapan" group-title="Japanese",CGNTV Japan
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
