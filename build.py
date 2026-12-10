@@ -306,6 +306,8 @@ def main():
             stats[f"{source} kept"] += 1
 
     keep.sort(key=lambda x: (attr(x[0], "group-title").lower(), name(x[0]).lower()))
+    for line, rest in parse_m3u(open("asia.m3u", encoding="utf-8").read()):
+        keep.append((line, rest))
 
     # Load every guide
     progs = collections.defaultdict(list)  # channel id -> its listings
