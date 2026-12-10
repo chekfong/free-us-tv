@@ -2029,3 +2029,29 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-61ddcc6023da
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62316e8eb9d292cb4ad7499f/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="5e8df4bc16e34700077e77d3" tvg-id="5e8df4bc16e34700077e77d3" tvg-chno="8912" tvg-name="Western TV" tvg-logo="https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png" group-title="Westerns",Western TV
 https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
+#EXTINF:-1 tvg-chno="9700" tvg-id="asia.nhkworldjapan" group-title="Asia",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-chno="9701" tvg-id="asia.arirangtv" group-title="Asia",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="9702" tvg-id="asia.arirangun" group-title="Asia",Arirang UN
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="9703" tvg-id="asia.cna" group-title="Asia",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-chno="9704" tvg-id="asia.cgtn" group-title="Asia",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-chno="9705" tvg-id="asia.cgtndocumentary" group-title="Asia",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-chno="9706" tvg-id="asia.indiatoday" group-title="Asia",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-chno="9707" tvg-id="asia.ndtv24x7" group-title="Asia",NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-chno="9708" tvg-id="asia.ndtvprofit" group-title="Asia",NDTV Profit
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-chno="9709" tvg-id="asia.ndtvindia" group-title="Asia",NDTV India
+https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
+#EXTINF:-1 tvg-chno="9710" tvg-id="asia.thaipbs" group-title="Asia",Thai PBS
+https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
+#EXTINF:-1 tvg-chno="9711" tvg-id="asia.vtv4" group-title="Asia",VTV4
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+#EXTINF:-1 tvg-chno="9712" tvg-id="asia.aljazeeraenglish" group-title="Asia",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
