@@ -2221,3 +2221,77 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-chno="10161" tvg-id="chinese.154" group-title="Chinese",Yichang Sanxia Travel & Life Channel
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-chno="10162" tvg-id="chinese.201" group-title="Chinese",Zhejiang Satellite TV
+http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
+#EXTINF:-1 tvg-chno="10163" tvg-id="chinese.202" group-title="Chinese",Zhejiang Qianjiang
+http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1 tvg-chno="10164" tvg-id="chinese.203" group-title="Chinese",Zhejiang Economy and Life
+http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-chno="10165" tvg-id="chinese.204" group-title="Chinese",Zhejiang Education and Science
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-chno="10166" tvg-id="chinese.205" group-title="Chinese",Zhejiang Minsheng
+http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-chno="10167" tvg-id="chinese.206" group-title="Chinese",Zhejiang Public News
+http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+#EXTINF:-1 tvg-chno="10168" tvg-id="chinese.207" group-title="Chinese",Zhejiang Children
+http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
+#EXTINF:-1 tvg-chno="10169" tvg-id="chinese.208" group-title="Chinese",China Blue News
+http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 tvg-chno="10170" tvg-id="chinese.209" group-title="Chinese",Zhijiang Documentary
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-chno="10171" tvg-id="chinese.210" group-title="Chinese",Jiutai TV
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10172" tvg-id="chinese.211" group-title="Chinese",Wangqing TV
+http://stream5.jlntv.cn/wq/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10173" tvg-id="chinese.212" group-title="Chinese",Dehui TV
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10174" tvg-id="chinese.213" group-title="Chinese",Dunhua TV
+http://stream8.jlntv.cn/dhtv/playlist.m3u8
+#EXTINF:-1 tvg-chno="10175" tvg-id="chinese.214" group-title="Chinese",Dongfeng TV
+http://stream5.jlntv.cn/df/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10176" tvg-id="chinese.215" group-title="Chinese",Shuangliao TV
+http://stream5.jlntv.cn/sl/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10177" tvg-id="chinese.216" group-title="Chinese",Liuhe TV
+http://stream5.jlntv.cn/lh/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10178" tvg-id="chinese.217" group-title="Chinese",Huadian TV
+http://stream10.jlntv.cn/huadian/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10179" tvg-id="chinese.218" group-title="Chinese",Hunchun News
+http://stream8.jlntv.cn/hctv/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10180" tvg-id="chinese.219" group-title="Chinese",Baishan Public
+http://stream8.jlntv.cn/baishan2/playlist.m3u8
+#EXTINF:-1 tvg-chno="10181" tvg-id="chinese.220" group-title="Chinese",Panshi TV
+http://stream5.jlntv.cn/ps/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10182" tvg-id="chinese.221" group-title="Chinese",Shulan News
+http://stream8.jlntv.cn/shulan/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10183" tvg-id="chinese.222" group-title="Chinese",Huinan News
+http://stream5.jlntv.cn/hn/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10184" tvg-id="chinese.223" group-title="Chinese",Tonghua County
+http://stream5.jlntv.cn/thx/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10185" tvg-id="chinese.224" group-title="Chinese",Jingyu TV
+http://stream8.jlntv.cn/jytv/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10186" tvg-id="chinese.225" group-title="Chinese",Longjing TV
+http://stream8.jlntv.cn/ljtv/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10187" tvg-id="chinese.226" group-title="Chinese",Changbaishan TV
+http://stream8.jlntv.cn/cbstv/sd/live.m3u8
+#EXTINF:-1 tvg-chno="10188" tvg-id="chinese.227" group-title="Chinese",Renqiu General
+https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10189" tvg-id="chinese.228" group-title="Chinese",Xinglong General
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10190" tvg-id="chinese.229" group-title="Chinese",Pingquan General
+https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10191" tvg-id="chinese.230" group-title="Chinese",Changli General
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10192" tvg-id="chinese.231" group-title="Chinese",Qinghe Economy
+https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10193" tvg-id="chinese.232" group-title="Chinese",Xingtai Life
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10194" tvg-id="chinese.233" group-title="Chinese",Handan Public
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10195" tvg-id="chinese.234" group-title="Chinese",Handan News
+https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10196" tvg-id="chinese.235" group-title="Chinese",Handan Science and Education
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10197" tvg-id="chinese.236" group-title="Chinese",Luanping News
+http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-chno="10198" tvg-id="chinese.237" group-title="Chinese",Xingtai General
+http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
