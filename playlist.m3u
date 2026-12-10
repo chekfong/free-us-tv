@@ -2103,3 +2103,13 @@ https://stream3.shopch.jp/HLS/master.m3u8
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 #EXTINF:-1 tvg-chno="10903" tvg-id="japanese.cgntvjapan" group-title="Japanese",CGNTV Japan
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 tvg-chno="10904" tvg-id="japanese.nittelenews" group-title="Japanese",Nittele News
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-chno="10905" tvg-id="japanese.mbsnews" group-title="Japanese",MBS News
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-chno="10513" tvg-id="korean.ebsplus1" group-title="Korean",EBS Plus 1
+https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10514" tvg-id="korean.ebsplus2" group-title="Korean",EBS Plus 2
+https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-chno="10107" tvg-id="chinese.fuzhouchildren" group-title="Chinese",Fuzhou Children
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
