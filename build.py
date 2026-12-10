@@ -308,6 +308,7 @@ def main():
     keep.sort(key=lambda x: (attr(x[0], "group-title").lower(), name(x[0]).lower()))
     for line, rest in parse_m3u(open("asia.m3u", encoding="utf-8").read()):
         keep.append((line, rest))
+    keep = [k for k in keep if name(k[0]) not in open("dead.txt", encoding="utf-8").read().splitlines()]
 
     # Load every guide
     progs = collections.defaultdict(list)  # channel id -> its listings
